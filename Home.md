@@ -1,1 +1,1 @@
-msc-iot-coffeemachine-rewarding-system
+welcome to msc-iot-coffeemachine-rewarding-system wiki
